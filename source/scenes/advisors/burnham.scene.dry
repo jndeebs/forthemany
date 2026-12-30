@@ -1,0 +1,13 @@
+title: Andy Burnham
+is-pinned-card: true 
+tags: advisor, tribune
+card-image: img/portraits/AndyBurnham.jpg
+new-page: true
+view-if: burnham_advisor = 1
+
+= Andy Burnham
+
+Burnham is a former Brownite minister, with growing 'soft left' sympathies.
+
+- @
+- @root: Return to main
