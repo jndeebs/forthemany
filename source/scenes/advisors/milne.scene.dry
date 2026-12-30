@@ -1,0 +1,38 @@
+title: Seamus Milne
+is-pinned-card: true
+tags: advisor, left
+card-image: img/portraits/seamusmilne.jpg
+view-if: milne_advisor = 1
+new-page: true 
+
+= Seamus Milne
+
+Milne is a former columnist and associate editor at the Guardian. He is on the 'hard left' of the <span style="color: #c00000;">**Labour Party**</span>, highly critical of the European Union and NATO.
+
+- @media_strategy
+- @against_NATO
+- @support_lexit
+- @root: Return to main
+
+@media_strategy
+title: Media Strategy
+subtitle: As our Director of Strategy and Communications, Milne can direct out media strategy.
+unavailable-subtitle: [? if advisor_action_timer > 0 : [+ advisor_action_timer +] months before next advisor action. ?]
+choose-if: advisor_action_timer = 0
+on-arrival: advisor_action_timer = 6
+go-to: media
+
+@against_NATO
+title: Against NATO
+subtitle: Milne can push the party to adopt an anti-imperialist foreign policy.
+unavailable-subtitle: [? if advisor_action_timer > 0 : [+ advisor_action_timer +] months before next advisor action. ?]
+choose-if: advisor_action_timer = 0
+on-arrival: advisor_action_timer = 6; left_strength += 5; kpd_relation += 4*(1-dissent); reformist_dissent += 2; communist_coalition += 1 if kpd_cooperation_seen <= 1; kpd_cooperation_seen += 1
+
+Milne has built support in <span style="color: #c00000;">**Labour**</span> for NATO withdrawal, and unilateral nuclear disarmament. 
+
+@support_lexit
+title: Campaign for Lexit
+subtitle: Build support for a pro-'Lexit' policy within the party.
+unavailable-subtitle: [? if advisor_action_timer > 0 : [+ advisor_action_timer +] months before next advisor action. ?]
+choose-if: advisor_action_timer = 0 and referendum_date_seen = 1
