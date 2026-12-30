@@ -1,6 +1,6 @@
 title: Tom Watson
 is-pinned-card: true
-tags: advisor, brownite
+tags: advisor, right
 card-image: img/portraits/TomWatson.jpg
 view-if: watson_advisor = 1
 new-page: true 
