@@ -1,0 +1,13 @@
+title: Sadiq Khan
+is-pinned-card: true
+tags: advisor, tribune
+card-image: img/portraits/sadiqkhan.jpg
+view-if: khan_advisor = 1
+new-page: true
+
+= Sadiq Khan
+
+Khan is <span style="color: #c00000;">**Labour**</span>'s candidate for the London Mayoralty.
+
+- @
+- @root: Return to main
