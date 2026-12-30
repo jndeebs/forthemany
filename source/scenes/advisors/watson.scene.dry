@@ -1,0 +1,12 @@
+title: Tom Watson
+is-pinned-card: true
+tags: advisor, brownite
+card-image: img/portraits/TomWatson.jpg
+view-if: watson_advisor = 1
+new-page: true 
+
+= Tom Watson
+
+Tom Watson [? if deputy_leader = "Watson": is ?][? if deputy_leader != "Braun" : was ?] the deputy leader of the <span style="color: #c00000;">Labour Party</span>.
+
+
