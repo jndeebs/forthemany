@@ -1,0 +1,14 @@
+title: Keir Starmer
+is-pinned-card: true
+tags: advisor, tribune
+card-image: img/portraits/KeirStarmer.jpg
+view-if: starmer_advisor = 1
+new-page: true
+#face-image: img/portraits/KeirStarmer.jpg
+
+= Keir Starmer
+
+Starmer is a former lawyer and head of the Crown Prosecution Service. He is considered ideologically flexible.
+
+- @
+- @root: Return to main
